@@ -5,3 +5,7 @@ p {
 h1 {
     background-color: lightblue;
 }
+
+.my-class {
+    text-align: center;
+}
